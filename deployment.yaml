@@ -1,20 +1,19 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: mydeploy
+  name: app-deploy
 spec:
   replicas: 1
   selector:
     matchLabels:
-      name: mydeploy1
+      app: my-deploy1
   template:
     metadata:
-      name: mypod1
-      labels:
-        name: mydeploy1
+     labels:
+      app: my-deploy1
     spec:
-      containers:
-      - name: mycontainer
-        image: sumeetkulkarni/ci-cd-pipeline:latest   # replace with your Docker-image pushed on Dockerhub
-        ports:
-        - containerPort: 8080
+     containers:
+     - name: mycontainer
+       image: prathiksha3/integration-app
+       ports: 
+       - containerPort: 8080
