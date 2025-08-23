@@ -8,6 +8,6 @@ spec:
    app: my-deploy1
   ports:
     - port: 80
-      targetPort: 8080
+      targetPort: 8000
       nodePort: 31234
       protocol: TCP
