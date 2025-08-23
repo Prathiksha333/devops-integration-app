@@ -14,6 +14,6 @@ spec:
     spec:
      containers:
      - name: mycontainer
-       image: prathiksha3/devops-integration-app
+       image: prathiksha3/devops-integration
        ports: 
        - containerPort: 8080
